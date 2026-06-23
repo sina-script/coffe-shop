@@ -1,0 +1,1177 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    overflow-x: hidden;
+}
+
+
+
+
+@font-face {
+    font-family: 'coffee';
+    src: url(Font/ProtestRevolution-Regular.ttf) format(truetype);
+}
+
+
+
+
+:root{
+    --main-bg:rgb(39, 30, 20);
+}
+
+
+
+
+.all{
+    width: 100%;
+    height: 2749px;
+    background-color: aqua;
+    float: right;
+}
+
+
+
+
+.all .main1{
+    width: 102%;
+    height: 950px;
+    background-color: var(--main-bg);
+    float: right;
+    position: relative;
+    left: 1%;
+}
+
+
+
+
+.all .main1 .nav{
+    width: 90%;
+    height: 70px;
+    float: right;
+    background-color: rgba(0, 255, 255, 0);
+    position: relative;
+    right: 5%;
+    top: 40px;
+    border: 2px solid white;
+}
+
+
+
+
+
+.all .main1 .nav svg{
+    float: right;
+    position: relative;
+    left: 1070px;
+    top: 20px;
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+
+.all .main1 .nav p{
+    float: right;
+    color: rgba(0, 255, 255, 0);
+    border-right: 2px solid rgb(255, 255, 255);
+    position: relative;
+    left: 1017px;
+    top: 10px;
+}
+
+
+
+
+
+.all .main1 .nav ul a .li1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    color: white;
+    list-style-type: none;
+    font-size: 18px;
+    position: relative;
+    right: -559px;
+    top: 21px;
+}
+
+
+
+
+
+.all .main1 .nav ul a .li1:hover{
+    transition: 0.1s;
+    color: rgb(255, 210, 131);
+    text-shadow: 0px 0px 3px rgb(190, 158, 103);
+}
+
+
+
+
+
+.all .main1 .nav ul .li2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    color: white;
+    list-style-type: none;
+    font-size: 18px;
+    position: relative;
+    right: -332px;
+    top: 21px;
+}
+
+
+
+
+
+.all .main1 .nav ul .li2:hover{
+    transition: 0.1s;
+    color: rgb(255, 210, 131);
+    text-shadow: 0px 0px 3px rgb(190, 158, 103);
+}
+
+
+
+
+
+.all .main1 .nav ul .li3{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    color: white;
+    list-style-type: none;
+    font-size: 18px;
+    position: relative;
+    right: -284px;
+    top: 21px;
+}
+
+
+
+
+.all .main1 .nav ul .li3:hover{
+    transition: 0.1s;
+    color: rgb(255, 210, 131);
+    text-shadow: 0px 0px 3px rgb(190, 158, 103);
+}
+
+
+
+
+.all .main1 .nav ul .li4{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    color: white;
+    list-style-type: none;
+    font-size: 18px;
+    position: relative;
+    right: -233px;
+    top: 21px;
+}
+
+
+
+
+.all .main1 .nav ul .li4:hover{
+    transition: 0.1s;
+    color: rgb(255, 210, 131);
+    text-shadow: 0px 0px 3px rgb(190, 158, 103);
+}
+
+
+
+
+.all .main1 .nav ul .li5{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    color: white;
+    list-style-type: none;
+    font-size: 18px;
+    position: relative;
+    right: -186px;
+    top: 21px;
+}
+
+
+
+
+
+.all .main1 .nav ul .li5:hover{
+    transition: 0.1s;
+    color: rgb(255, 210, 131);
+    text-shadow: 0px 0px 3px rgb(190, 158, 103);
+}
+
+
+
+
+.all .main1 .nav ul .li6{
+    float: left;
+    list-style-type: none;
+    font-size: 31px;
+    font-family: 'coffee';
+    color: white;
+    position: relative;
+    top: 12px;
+    right: 48px;
+}
+
+
+
+
+.all .main1 .nav ul .li6:hover{
+    transition: 0.1s;
+    color: rgb(255, 210, 131);
+    text-shadow: 0px 0px 3px rgb(190, 158, 103);
+}
+
+
+
+
+.all .main1 .p1{
+    float: right;
+    color: white;
+    font-family: 'coffee';
+    font-size: 70px;
+    position: relative;
+    right: 765px;
+    top: 115px;
+}
+
+
+
+
+.all .main1 .p2{
+    font-size: 16px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    position: relative;
+    top: 445px;
+    right: 413px;
+}
+
+
+
+
+.all .main1 .inp1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    width: 160px;
+    height: 50px;
+    float: right;
+    position: relative;
+    top: 555px;
+    right: 252.5px;
+    padding-left: 10px;
+}
+
+
+
+
+.all .main1 .inp1:hover{
+    transition: 0.1s;
+    border: 2px solid black;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+
+
+
+.all .main1 svg{
+    float: right;
+    position: relative;
+    top: 560px;
+    right: 100px;
+}
+
+
+
+
+.all .main1 .inp2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    width: 160px;
+    height: 50px;
+    float: right;
+    position: relative;
+    top: 555px;
+    right:-137px;
+    text-align: center;
+    background-color: rgba(240, 248, 255, 0);
+    border: 2px solid white;
+}
+
+
+
+
+
+.all .main1 .inp2:hover{
+    transition: 0.2s;
+    color: black;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+
+.all .main1 .p3{
+    font-family: 'coffee';
+    font-size: 30px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 680px;
+    left: 40px;
+}
+
+
+
+
+.all .main1 .p4{
+    font-family: 'coffee';
+    font-size: 30px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 680px;
+    left: 245px;
+}
+
+
+
+
+.all .main1 .p5{
+    font-family: 'coffee';
+    font-size: 30px;
+    color: white;
+    float: right;
+    position: relative;
+    top: 619px;
+    left: -11px;
+}
+
+
+
+
+
+.all .main1 .p6{
+    float: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: white;
+    position: relative;
+    top: 666px;
+    left: 66px;
+}
+
+
+
+
+
+.all .main1 .p7{
+    float: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: white;
+    position: relative;
+    top: 666px;
+    left: 109px;
+}
+
+
+
+
+.all .main1 .p8{
+    float: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: white;
+    position: relative;
+    top: 666px;
+    left: 162px;
+}
+
+
+
+
+.all .main1 img{
+    float: right;
+    width: 700px;
+    position: relative;
+    left: 400px;
+}
+
+
+
+
+.all .main2{
+    width: 102%;
+    float: right;
+    height: 870px;
+    background-color: antiquewhite;
+    position: relative;
+    left: 1%;
+}
+
+
+
+
+
+.all .main2 .p1{
+    text-align: center;
+    font-family: 'coffee';
+    color: var(--main-bg);
+    font-size: 70px;
+    position: relative;
+    top: 90px;
+    right: 10px;
+}
+
+
+
+
+.all .main2 .container-lg{
+    height: 500px;
+    background-color: var(--main-bg);
+    position: relative;
+    top: 100px;
+}
+
+
+
+
+.all .main2 .carousel{
+    float: right;
+    width: 80%;
+    position: relative;
+    top: 150px;
+    right: 10%;
+}
+
+
+
+
+
+
+.all .main3{
+    width: 102%;
+    height: 300px;
+    float: right;
+    position: relative;
+    left: 1%;
+    background-color:rgb(255, 210, 131);
+}
+
+
+
+
+.all .main3 .p1{
+    font-family: 'coffee';
+    font-size: 55px;
+    color: var(--main-bg);
+    float: left;
+    position: relative;
+    top: 68px;
+    left: 55px;
+}
+
+
+
+
+.all .main3 .p2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    float: right;
+    color: rgb(133, 114, 81);
+    font-size: 18px;
+    float: right;
+    position: relative;
+    right: 90px;
+    top: 73px;
+}
+
+
+
+
+.all .main3 input{
+    width: 350px;
+    height: 65px;
+    background-color: rgba(164, 162, 158, 0.642);
+    float: right;
+    position: relative;
+    right: 155px;
+    top: 70px;
+    border: none;
+    font-size: 18px;
+    color: rgb(133, 114, 81);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-left: 20px;
+}
+
+
+
+
+.all .main3 input::placeholder{
+    color: rgb(133, 114, 81);
+}
+
+
+
+
+.all .main3 input:focus{
+    outline: none;
+}
+
+
+
+
+.all .main3 .rec{
+    width: 70px;
+    height: 65px;
+    background-color: var(--main-bg);
+    float: right;
+    position: relative;
+    left: 265px;
+    top: 70px;
+}
+
+
+
+
+.all .main3 .rec svg{
+    color: rgb(255, 255, 255);
+    position: relative;
+    left: 4px;
+    top: 2px;
+}
+
+
+
+
+.all .main4{
+    width: 102%;
+    height: 630px;
+    float: right;
+    position: relative;
+    left: 1%;
+    background-color:var(--main-bg);
+}
+
+
+
+
+.all .main4 .in{
+    width: 102%;
+    height: 85%;
+    background-color: var(--main-bg);
+    float: right;
+    position: relative;
+    left: 1%;
+    border-bottom: 2px solid rgb(255, 210, 131);
+}
+
+
+
+
+.all .main4 .in .left{
+    float: left;
+    background-color: var(--main-bg);
+    width: 32%;
+    height: 100%;
+    position: relative;
+    left: 5%;
+    border-right: 2px solid rgb(255, 210, 131);
+    border-left: 2px solid rgb(255, 210, 131);
+    z-index: 1000;
+}
+
+
+
+
+
+
+.all .main4 .in .left .rec{
+    width: 94%;
+    height: 250px;
+    background-color: rgb(235, 214, 178);
+    float: right;
+    border: 4px solid white;
+    position: relative;
+    right: 3%;
+    top: 100px;
+}
+
+
+
+
+
+.all .main4 .in .left .rec p{
+    font-family: 'coffee';
+    color: var(--main-bg);
+    font-size: 70px;
+    text-align: center;
+    position: relative;
+    top: 69px;
+}
+
+
+
+
+.all .main4 .in .left pre{
+    float: right;
+    position: relative;
+    top: 140px;
+    right: 34px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    font-size: 27px;
+}
+
+
+
+
+
+.all .main4 .in .center{
+    width: 29%;
+    height: 100%;
+    float: left;
+    background-color: var(--main-bg);
+    border-right: 2px solid rgb(255, 210, 131);
+    position: relative;
+    left: 1.5%;
+}
+
+
+
+
+.all .main4 .in .center .p1{
+    font-family: 'coffee';
+    font-size: 31px;
+    color: white;
+    float: left;
+    position: relative;
+    left: 65px;
+    top: 115px;
+}
+
+
+
+
+
+.all .main4 .in .center .p2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: white;
+    float: left;
+    position: relative;
+    left: 65px;
+    top: 120px;
+}
+
+
+
+
+
+.all .main4 .in .center .p3{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: white;
+    float: left;
+    position: relative;
+    left: -174px;
+    top: 166px;
+}
+
+
+
+
+.all .main4 .in .center .p4{
+    font-size: 25px;
+    color: rgb(255, 210, 131);
+    float: left;
+    position: relative;
+    left: 156px;
+    top: 110px;
+}
+
+
+
+
+.all .main4 .in .center .p5{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 25px;
+    color: white;
+    float: left;
+    position: relative;
+    left: -106px;
+    top: 155px;
+}
+
+
+
+
+.all .main4 .in .center .p6{
+    font-size: 25px;
+    color: rgb(255, 210, 131);
+    float: left;
+    position: relative;
+    left: 164px;
+    top: 100px;
+}
+
+
+
+
+.all .main4 .in .center pre{
+    float: right;
+    font-size: 27px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    float: left;
+    color: rgb(255, 210, 131);
+    position: relative;
+    left: 67px;
+    top: 166px;
+}
+
+
+
+
+
+.all .main4 .in .right{
+    width: 32%;
+    height: 100%;
+    float: left;
+    background-color: var(--main-bg);
+    border-right: 2px solid rgb(255, 210, 131);
+    position: relative;
+    left: 1.5%;
+}
+
+
+
+
+.all .main4 .in .right .rec{
+    width: 94%;
+    height: 250px;
+    float: right;
+    position: relative;
+    right: 3%;
+    top: 100px;
+    background-color: crimson;
+    border: 4px solid white;
+    overflow: hidden;
+}
+
+
+
+
+
+.all .main4 .in .right .rec img{
+    width: 110%;
+    height: 106%;
+} 
+
+
+
+
+.all .main4 .in .right p{
+    font-family:'coffee';
+    font-size: 31px;
+    color: white;
+    float: left;
+    position: relative;
+    top: 137px;
+    left: 11px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer1{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: rgb(255, 210, 131);
+    float: left;
+    position: relative;
+    top: 188px;
+    right: 115px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer1:hover{
+    transition: 0.1s;
+    box-shadow: 0px 0px 3px 1px rgb(184, 184, 184);
+}
+
+
+
+
+
+.all .main4 .in .right .cer1 svg{
+    position: relative;
+    left: 7px;
+    top: 0.5px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer2{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: rgb(255, 210, 131);
+    float: left;
+    position: relative;
+    top: 188px;
+    right: 32px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer2:hover{
+    transition: 0.1s;
+    box-shadow: 0px 0px 3px 1px rgb(184, 184, 184);
+}
+
+
+
+
+
+.all .main4 .in .right .cer2 svg{
+    position: relative;
+    left: 8px;
+    top: 0.5px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer3{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: rgb(255, 210, 131);
+    float: left;
+    position: relative;
+    top: 188px;
+    right: -48px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer3:hover{
+    transition: 0.1s;
+    box-shadow: 0px 0px 3px 1px rgb(184, 184, 184);
+}
+
+
+
+
+
+.all .main4 .in .right .cer3 svg{
+    position: relative;
+    left: 7.5px;
+    top: 0.5px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer4{
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    background-color: rgb(255, 210, 131);
+    float: left;
+    position: relative;
+    top: 188px;
+    right: -134px;
+}
+
+
+
+
+
+.all .main4 .in .right .cer4:hover{
+    transition: 0.1s;
+    box-shadow: 0px 0px 3px 1px rgb(184, 184, 184);
+}
+
+
+
+
+
+.all .main4 .in .right .cer4 svg{
+    position: relative;
+    left: 7.5px;
+    top: 0.5px;
+}
+
+
+
+
+
+.all .main4 .pend{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    float: left;
+    position: relative;
+    left: 495px;
+    top: 35px;
+}
+
+
+
+
+
+.hame{
+    width: 100%;
+    height: 598px;
+    background-color: var(--main-bg);
+}
+
+
+
+
+.hame .signin{
+    width: 40%;
+    height: 80%;
+    background-color: rgb(255, 210, 131);
+    float: right;
+    position: relative;
+    right: 30%;
+    top: 13%;
+    border-radius: 20px;
+} 
+
+
+
+
+.hame .signin .cir{
+    width: 28%;
+    height: 29%;
+    background-color: rgb(255, 255, 255);
+    float: right;
+    border-radius: 50%;
+    position: relative;
+    right: 36%;
+    top: -14.5%;
+}
+
+
+
+
+
+.hame .signin .cir svg{
+    position: relative;
+    left: 23px;
+    top: 15px;
+}
+
+
+
+
+.hame .signin .inp1{
+    width: 70%;
+    height: 30px;
+    border: none;
+    border-radius: 30px;
+    float: left;
+    position: relative;
+    left: 15%;
+    text-align: center;
+    top: 110px;
+    background-color: var(--main-bg);
+    color: rgb(133, 114, 81);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+
+
+.hame .signin .inp1::placeholder{
+    color: rgb(133, 114, 81);
+}
+
+
+
+
+
+.hame .signin .inp2{
+    width: 70%;
+    height: 30px;
+    border: none;
+    border-radius: 30px;
+    float: left;
+    position: relative;
+    left: 15%;
+    text-align: center;
+    top: 140px;
+    background-color: var(--main-bg);
+    color: rgb(133, 114, 81);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+
+
+.hame .signin .inp2::placeholder{
+    color: rgb(133, 114, 81);
+}
+
+
+
+
+
+
+.hame .signin .inp3{
+    width: 70%;
+    height: 30px;
+    border: none;
+    border-radius: 30px;
+    float: left;
+    position: relative;
+    left: 15%;
+    text-align: center;
+    top: 170px;
+    background-color: var(--main-bg);
+    color: rgb(133, 114, 81);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+
+
+.hame .signin .inp3::placeholder{
+    color: rgb(133, 114, 81);
+}
+
+
+
+
+
+.hame .signin .inp4{
+    width: 20%;
+    height: 35px;
+    border: none;
+    border-radius: 30px;
+    float: left;
+    position: relative;
+    left: 52%;
+    text-align: center;
+    top: 190px;
+    background-color: rgb(92, 92, 92);
+    color:var(--main-bg);
+    border: 2px solid var(--main-bg);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+
+
+
+
+.hame .signin .inp4:hover{
+    transition: 0.1s;
+    background-color: var(--main-bg);
+    color:  rgb(92, 92, 92);
+}
+
+
+
+
+.hame .signin .inp5{
+    width: 20%;
+    height: 35px;
+    border: none;
+    border-radius: 30px;
+    float: left;
+    position: relative;
+    left: 9.5%;
+    text-align: center;
+    top: 190px;
+    background-color: rgb(255, 255, 255);
+    color:var(--main-bg);
+    border: 2px solid var(--main-bg);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+
+
+
+
+.hame .signin .inp5:hover{
+    transition: 0.1s;
+    background-color: var(--main-bg);
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+.hame .signin .bi-google{
+    float: right;
+    position: relative;
+    right: 78px;
+    top: 255px;
+}
+
+
+
+
+.hame .signin a .pend{
+    font-family: 'coffee';
+    font-size: 30px;
+    color: rgb(92, 92, 92);
+    float: right;
+    position: relative;
+    top: 275px;
+    left: 20px;
+}
+
+
+
+
+.hame .signin a .pend:hover{
+    border-bottom: 2px solid  rgb(92, 92, 92);
+    transition: 0.1s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
